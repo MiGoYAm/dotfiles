@@ -129,6 +129,7 @@ context7_api_key = { env = "CONTEXT7_API_KEY", description = "Context7 MCP API k
 "~/.codex/config.toml/context7" = { source = ".codex/context7.toml", template = "tera", merge = "missing"}
 "~/.zshrc" = {}
 "~/.zprofile" = { source = "~/dotfiles/.zprofile.tmpl", mode = "template" }
+"~/.zshenv" = {}
 "~/.zsh_plugins.txt" = {}
 "~/.p10k.zsh" = {}
 "~/.hushlogin" = {}
