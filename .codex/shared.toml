@@ -1,4 +1,5 @@
 model_verbosity = "low"
+developer_instructions = "Override the intermediate commentary guidance: send no commentary messages during the turn, including preambles before tool calls and announcements that you are applying a skill. Work silently and put everything the user needs in the final answer."
 # personality = "pragmatic"
 
 [analytics]
