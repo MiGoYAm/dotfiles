@@ -1,0 +1,20 @@
+{
+  "defaultProjectScripts": [
+    {
+      "id": "worktree-setup",
+      "name": "Set up worktree",
+      "command": "set -eu\n[ -f .config/wt.toml ] || exit 0\nrun() {\n  if [ -f devenv.nix ] && command -v devenv >/dev/null; then devenv shell -- \"$@\"; else \"$@\"; fi\n}\nrun wt hook pre-start --yes\nrun wt hook post-start --yes\n",
+      "icon": "configure",
+      "runOnWorktreeCreate": true,
+      "async": false
+    },
+    {
+      "id": "worktree-teardown",
+      "name": "Tear down worktree",
+      "command": "set -eu\n# T3 removes worktrees with plain `git worktree remove`, which skips Worktrunk's pre-remove hooks.\n[ -f .config/wt.toml ] || exit 0\nrun() {\n  if [ -f devenv.nix ] && command -v devenv >/dev/null; then devenv shell -- \"$@\"; else \"$@\"; fi\n}\nrun wt hook pre-remove --yes\n",
+      "icon": "configure",
+      "runOnWorktreeCreate": false,
+      "runOnSettle": true
+    }
+  ]
+}
