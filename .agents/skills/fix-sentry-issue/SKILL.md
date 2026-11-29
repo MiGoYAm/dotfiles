@@ -24,8 +24,12 @@ reproduction when one is possible.
 
 ## Outcomes
 
-- **Already fixed on the target branch.**: Resolve the issue with the fixing commit SHA
-  linked, or a comment naming the fix when no SHA links.
+T3's `link_issue` does not accept Sentry issues; the links below live in
+Sentry and in the PR description.
+
+- **Already fixed on the target branch.**: Resolve the issue in Sentry with
+  `update_issue` and `inCommit` set to the fixing commit SHA, or with a
+  comment naming the fix when Sentry rejects the SHA.
 - **Transient cause that has cleared**, such as a stale cache entry. Comment
   with the cause and evidence, then resolve.
 - **External cause**, such as a database outage or a 5xx from another
