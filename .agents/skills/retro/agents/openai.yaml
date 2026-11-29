@@ -1,5 +1,5 @@
 interface:
   display_name: "Retro"
-  short_description: "Conduct a retrospective on a coding session."
+  short_description: "Review T3 Code sessions from a given window and fix the agent setup."
 policy:
   allow_implicit_invocation: false
