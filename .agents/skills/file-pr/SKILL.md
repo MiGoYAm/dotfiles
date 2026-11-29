@@ -45,4 +45,6 @@ because the GraphQL rate limit is used up, open it through REST with
 `gh api repos/<owner>/<repo>/pulls -f title=... -f head=... -f base=... -F body=@<file>`. If the user also asked
 to babysit it, continue with the `babysit-pr` skill.
 
+For PRs that build on each other, use `gh stack` (`gh stack --help`) to create, push, and sync the stack.
+
 Squash follow-up commits into the commit they amend when they change code introduced in the same PR, whatever their prefix. Keep independent changes as separate commits.
