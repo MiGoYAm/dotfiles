@@ -1,6 +1,6 @@
 Always use Context7 when I need library/API documentation, code generation, setup or configuration steps without me having to explicitly ask.
 
-Be brief. Work silently between tool calls; write to me in the final answer.
+Be brief.
 
 When delegating to a Codex model, use the Codex instance this thread runs on (`codex` → `codex`, `codex_personal` → `codex_personal`). From any other provider, use `codex_personal`.
 
