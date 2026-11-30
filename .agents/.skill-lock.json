@@ -11,15 +11,6 @@
       "installedAt": "2026-09-03T13:32:50.697Z",
       "updatedAt": "2026-09-05T11:50:38.924Z"
     },
-    "improve-codebase-architecture": {
-      "source": "mattpocock/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "skillPath": "skills/engineering/improve-codebase-architecture/SKILL.md",
-      "skillFolderHash": "587147dd230da299cc5e84971cb0a33f6676f8a6",
-      "installedAt": "2026-09-03T13:32:50.697Z",
-      "updatedAt": "2026-11-12T18:09:48.687Z"
-    },
     "web-animation-design": {
       "source": "connorads/dotfiles",
       "sourceType": "github",
