@@ -14,8 +14,8 @@ cause and its evidence.
 
 Start from Sentry MCP: the issue, its events and breadcrumbs, and
 sibling issues whose stack traces hit the same code; siblings often share
-the cause and the fix. Traces, logs and recent deploys can matter even when
-the issue does not point to them.
+the cause and the fix. Sentry's traces, logs and releases can matter even
+when the issue does not point to them.
 
 The cause is found when evidence beyond one event or a failed reproduction
 backs it: the failing code in the affected release, its state on the target
