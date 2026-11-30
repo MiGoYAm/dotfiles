@@ -145,7 +145,7 @@ context7_api_key = { env = "CONTEXT7_API_KEY", description = "Context7 MCP API k
 "~/.config/quickshell" = {}
 
 "~/.agents" = {}
-"~/.claude/skills/" = { source = "~/dotfiles/.agents/skills", mode ="symlink-each"}
+"~/.claude/skills" = { source = "~/dotfiles/.agents/skills" }
 "~/.config/opencode/opencode.jsonc" = {}
 "~/.config/opencode/AGENTS.md" = { source = "~/dotfiles/.agents/AGENTS.md" }
 "~/.claude/CLAUDE.md" = { source = "~/dotfiles/.agents/AGENTS.md" }
