@@ -150,6 +150,7 @@ context7_api_key = { env = "CONTEXT7_API_KEY", description = "Context7 MCP API k
 "~/.config/opencode/AGENTS.md" = { source = "~/dotfiles/.agents/AGENTS.md" }
 "~/.claude/CLAUDE.md" = { source = "~/dotfiles/.agents/AGENTS.md" }
 "~/.codex/AGENTS.md" = { source = "~/dotfiles/.agents/AGENTS.md" }
+"~/.codex/rules/default.rules" = { source = ".codex/default.rules" }
 
 [tasks.login-atuin]
 description = "Logowanie atuin"

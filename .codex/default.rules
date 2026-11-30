@@ -1,0 +1,2 @@
+# Codex appends a prefix_rule here when you pick "always allow" in an approval prompt.
+# Codex shows every rule to the model as "Approved command prefixes", so review new ones in git diff.
