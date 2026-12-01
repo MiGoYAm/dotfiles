@@ -222,6 +222,16 @@
       "installedAt": "2026-11-12T15:15:31.000Z",
       "updatedAt": "2026-11-22T20:04:16.138Z",
       "commit": "7a583913eb1b8d1a0ee76753d1a2cf072e7b54f9"
+    },
+    "leaving-pr-comments": {
+      "source": "t3dotgg/tstack",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/t3dotgg/tstack.git",
+      "commit": "11e37a74d0a6868c121cd0910ab2b3bd9873b92a",
+      "skillPath": "skills/leaving-pr-comments/SKILL.md",
+      "skillFolderHash": "3905d758fb70b4e660038456f86ac02343a3dedf",
+      "installedAt": "2026-12-01T17:46:13.145Z",
+      "updatedAt": "2026-12-01T17:46:13.145Z"
     }
   },
   "dismissed": {
