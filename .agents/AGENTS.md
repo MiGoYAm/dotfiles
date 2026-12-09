@@ -2,7 +2,9 @@ Always use Context7 when I need library/API documentation, code generation, setu
 
 Be brief.
 
-When delegating to a Codex model, use the Codex instance this thread runs on (`codex` → `codex`, `codex_personal` → `codex_personal`). From any other provider, use `codex_personal`.
+When delegating to a Codex model, use the Codex instance this thread runs on (`codex` → `codex`, `codex_personal` → `codex_personal`). From any other provider, use `codex_personal`. If that instance is at its usage limit, use `codex_personal_2`.
+
+A delegate that failed on a usage limit resumes by itself after the reset; `task_cancel` it when you hand its work to another.
 
 ## Polish
 

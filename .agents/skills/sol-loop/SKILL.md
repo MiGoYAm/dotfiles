@@ -61,6 +61,10 @@ Do not edit scoped files while review runs. Wait for the notice. Do not
 poll or start a second reviewer. Timeout, error, or no reply is not
 approval. On failure, cancel, verify stop, restart with the ledger.
 
+On a usage limit, keep Sol's context: `t3_thread_configure` the
+`childThreadId` onto another Codex instance (`codex_personal_2`), then
+`t3_thread_send` it "continue". This is the one use of `childThreadId`.
+
 Round 1 brief (T3 children get no history):
 
 ```
