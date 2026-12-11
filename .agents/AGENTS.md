@@ -4,7 +4,7 @@ Be brief.
 
 When delegating to a Codex model, use the Codex instance this thread runs on (`codex` → `codex`, `codex_personal` → `codex_personal`). From any other provider, use `codex_personal`. If that instance is at its usage limit, use `codex_personal_2`.
 
-A delegate that failed on a usage limit resumes by itself after the reset; `task_cancel` it when you hand its work to another.
+A delegate that hits a usage limit keeps its context when you move it: `t3_thread_configure` its `childThreadId` onto another Codex instance (`codex_personal_2`), then `t3_thread_send` it "continue". This is the one use of `childThreadId`. Left alone, it resumes by itself after the reset; `task_cancel` it when you hand its work to a new delegate instead.
 
 ## Polish
 

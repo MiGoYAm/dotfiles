@@ -5,10 +5,9 @@ description: Apply when fixing, investigating, or triaging a Sentry issue, or wh
 
 # Fix Sentry issue
 
-Done means the issue sits in a state backed by evidence: fixed by a PR,
-resolved with the commit or cause that explains it, or left open with the
-missing evidence named. Every comment or resolution you leave states the
-cause and its evidence.
+Done means the issue has an evidence-backed disposition. Record the cause and
+evidence for a fix or resolution, the rationale and reopening condition for an
+archive, or the missing evidence for an issue left open.
 
 ## Cause
 
@@ -26,6 +25,14 @@ reproduction when one is possible.
 
 T3's `link_issue` does not accept Sentry issues; the links below live in
 Sentry and in the PR description.
+
+- **Resolved** means recurrence is unexpected because the fix landed or the
+  incident cleared. Link the fixing commit or release when available so Sentry
+  can flag recurrence in a newer release as a regression.
+- **Archived** means recurrence is acceptable within a defined tolerance and
+  warrants action only if that tolerance is exceeded. Use it for verified
+  low-impact issues. Prefer `Archive Until Escalating`, or set a time, event
+  count, or affected-user threshold when it better defines when to revisit.
 
 - **Already fixed on the target branch.**: Resolve the issue in Sentry with
   `update_issue` and `inCommit` set to the fixing commit SHA, or with a
