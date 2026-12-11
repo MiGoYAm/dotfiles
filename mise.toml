@@ -122,7 +122,22 @@ three_finger_drag = false
 [bootstrap.secrets]
 context7_api_key = { env = "CONTEXT7_API_KEY", description = "Context7 MCP API key" }
 
-[dotfiles]
+[dotfile_groups.agents]
+root = ".agents"
+exclude = ["/*"]
+
+[dotfile_groups.agents.entries]
+"~/.agents" = { source = "~/dotfiles/.agents", mode = "symlink" }
+"~/.claude/skills" = { source = "~/dotfiles/.agents/skills", mode = "symlink" }
+"~/.config/opencode/AGENTS.md" = { source = "~/dotfiles/.agents/AGENTS.md" }
+"~/.claude/CLAUDE.md" = { source = "~/dotfiles/.agents/AGENTS.md" }
+"~/.codex/AGENTS.md" = { source = "~/dotfiles/.agents/AGENTS.md" }
+
+[dotfile_groups.desktop]
+root = "."
+exclude = ["/*"]
+
+[dotfile_groups.desktop.entries]
 "~/.claude/settings.json/shared" = { source = ".claude/settings.json", merge = true }
 "~/.claude.json/context7" = { source = ".claude/context7.json", template = "tera", merge = "missing"}
 "~/.codex/config.toml/shared" = { source = ".codex/shared.toml", merge = true }
@@ -138,18 +153,13 @@ context7_api_key = { env = "CONTEXT7_API_KEY", description = "Context7 MCP API k
 "~/.gitconfig-alergeek" = {}
 
 "~/.config/ghostty/config" = {}
-"~/.config/btop/btop.conf" = {}
-"~/.config/nvim" = {}
+"~/.config/btop/btop.conf/vim" = { source = ".config/btop/btop.conf", merge = true, format = "ini" }
+"~/.config/nvim" = { mode = "symlink" }
 "~/.config/mise/config.toml" = { source = "~/dotfiles/mise.toml" }
 "~/.config/niri/config.kdl" = {}
-"~/.config/quickshell" = {}
+"~/.config/quickshell" = { mode = "symlink" }
 
-"~/.agents" = {}
-"~/.claude/skills" = { source = "~/dotfiles/.agents/skills" }
 "~/.config/opencode/opencode.jsonc" = {}
-"~/.config/opencode/AGENTS.md" = { source = "~/dotfiles/.agents/AGENTS.md" }
-"~/.claude/CLAUDE.md" = { source = "~/dotfiles/.agents/AGENTS.md" }
-"~/.codex/AGENTS.md" = { source = "~/dotfiles/.agents/AGENTS.md" }
 "~/.codex/rules/default.rules" = { source = ".codex/default.rules" }
 
 [tasks.login-atuin]
