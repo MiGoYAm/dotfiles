@@ -1,4 +1,4 @@
-Always use Context7 when I need library/API documentation, code generation, setup or configuration steps without me having to explicitly ask.
+Use Context7 for library/API documentation and for setup or configuration steps.
 
 Be brief.
 
