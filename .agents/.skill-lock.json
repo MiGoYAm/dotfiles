@@ -32,13 +32,14 @@
       "updatedAt": "2026-11-18T19:48:42.402Z"
     },
     "babysit-pr": {
+      "commit": "b4260d887cf22bd26617cdf86847138577d46414",
       "installedAt": "2026-11-14T11:43:05.511Z",
-      "skillFolderHash": "7b4e3e4e0f8b53a1fd049d6a27d5f998395ace52",
+      "skillFolderHash": "0ca84e22a287f5e7e80800f45f1fbb1ae8621688",
       "skillPath": "skills/babysit-pr/SKILL.md",
       "source": "t3dotgg/tstack",
       "sourceType": "github",
       "sourceUrl": "https://github.com/t3dotgg/tstack.git",
-      "updatedAt": "2026-11-14T11:43:05.511Z"
+      "updatedAt": "2026-12-20T21:43:11.528Z"
     },
     "break-ui": {
       "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
@@ -81,52 +82,56 @@
       "updatedAt": "2026-09-05T11:50:38.924Z"
     },
     "full-send": {
+      "commit": "b4260d887cf22bd26617cdf86847138577d46414",
       "installedAt": "2026-11-14T11:42:10.602Z",
-      "skillFolderHash": "de21961fbb3f6892ab4ea1fb2b58e0f95debec87",
+      "skillFolderHash": "587876e9f070885b28ca1d89239068a82d978ed8",
       "skillPath": "skills/full-send/SKILL.md",
       "source": "t3dotgg/tstack",
       "sourceType": "github",
       "sourceUrl": "https://github.com/t3dotgg/tstack.git",
-      "updatedAt": "2026-11-14T11:42:10.602Z"
+      "updatedAt": "2026-12-20T21:43:11.532Z"
     },
     "full-stop": {
+      "commit": "b4260d887cf22bd26617cdf86847138577d46414",
       "installedAt": "2026-11-14T11:42:23.462Z",
-      "skillFolderHash": "16f14dba1ab91a1f7fbcce387b6b96cdd15fc4f5",
+      "skillFolderHash": "d6c9563e122ce8f0f5dc0f2582480236f8019100",
       "skillPath": "skills/full-stop/SKILL.md",
       "source": "t3dotgg/tstack",
       "sourceType": "github",
       "sourceUrl": "https://github.com/t3dotgg/tstack.git",
-      "updatedAt": "2026-11-14T11:42:23.462Z"
+      "updatedAt": "2026-12-20T21:43:11.535Z"
     },
     "grilling": {
+      "commit": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
       "installedAt": "2026-09-03T14:25:16.422Z",
       "pluginName": "mattpocock-skills",
-      "skillFolderHash": "f551b6e0d219fdda0b6abf277f8f915b3127d1e9",
+      "skillFolderHash": "0c1baffd5df8c711b6cb2c68948d671fbfa745fb",
       "skillPath": "skills/productivity/grilling/SKILL.md",
       "source": "mattpocock/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "updatedAt": "2026-11-12T18:09:48.961Z"
+      "updatedAt": "2026-12-20T21:43:11.549Z"
     },
     "leaving-pr-comments": {
-      "commit": "11e37a74d0a6868c121cd0910ab2b3bd9873b92a",
+      "commit": "b4260d887cf22bd26617cdf86847138577d46414",
       "installedAt": "2026-12-01T17:46:13.145Z",
-      "skillFolderHash": "3905d758fb70b4e660038456f86ac02343a3dedf",
+      "skillFolderHash": "676a9387a6b4a9e0d3ac2ed0eca3e86fe97598c0",
       "skillPath": "skills/leaving-pr-comments/SKILL.md",
       "source": "t3dotgg/tstack",
       "sourceType": "github",
       "sourceUrl": "https://github.com/t3dotgg/tstack.git",
-      "updatedAt": "2026-12-01T17:46:13.145Z"
+      "updatedAt": "2026-12-20T21:43:11.539Z"
     },
     "make-evergreen": {
+      "commit": "bfcfdebeba32418f2386495a90488734c29dddd9",
       "installedAt": "2026-11-13T12:20:02.988Z",
       "ref": "main",
-      "skillFolderHash": "b5e07dae8b3153b653a5d70a94d2ab3884bd516e",
+      "skillFolderHash": "c29decdb6847fcc3cee70cc008b875096655f313",
       "skillPath": "modules/home/agents/skills/make-evergreen/SKILL.md",
       "source": "kosciak9/wave-os",
       "sourceType": "github",
       "sourceUrl": "https://github.com/kosciak9/wave-os.git",
-      "updatedAt": "2026-11-13T12:20:02.988Z"
+      "updatedAt": "2026-12-20T21:43:11.574Z"
     },
     "principle-boundary-discipline": {
       "commit": "7a583913eb1b8d1a0ee76753d1a2cf072e7b54f9",
@@ -216,14 +221,15 @@
       "updatedAt": "2026-11-18T20:27:08.313Z"
     },
     "prototype": {
+      "commit": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
       "installedAt": "2026-09-03T14:25:16.428Z",
       "pluginName": "mattpocock-skills",
-      "skillFolderHash": "e41d92e171f074a2b6887d8f6faca4a15c83d1ca",
+      "skillFolderHash": "8772a89f74943327faafd692747b6cd778af7cca",
       "skillPath": "skills/engineering/prototype/SKILL.md",
       "source": "mattpocock/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "updatedAt": "2026-09-05T11:51:01.133Z"
+      "updatedAt": "2026-12-20T21:43:11.567Z"
     },
     "review-animations": {
       "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
@@ -236,13 +242,14 @@
       "updatedAt": "2026-12-18T14:54:14.495Z"
     },
     "sol-loop": {
+      "commit": "b4260d887cf22bd26617cdf86847138577d46414",
       "installedAt": "2026-11-14T11:41:39.243Z",
-      "skillFolderHash": "9d2b1c1b00bf54e1b4e6e6243aec6d39037ce624",
+      "skillFolderHash": "1e5b5a3b5469af92676b2aa711933664848ce470",
       "skillPath": "skills/sol-loop/SKILL.md",
       "source": "t3dotgg/tstack",
       "sourceType": "github",
       "sourceUrl": "https://github.com/t3dotgg/tstack.git",
-      "updatedAt": "2026-11-14T11:41:39.243Z"
+      "updatedAt": "2026-12-20T21:43:11.546Z"
     },
     "typescript-best-practices": {
       "installedAt": "2026-10-11T07:59:06.203Z",
