@@ -11,6 +11,10 @@ tokens, or trust, and fix the causes. The setup is everything an agent runs
 with: instruction files, skills, MCP servers, CLIs such as `agent-browser`,
 harness settings, and repository guardrails.
 
+The state of the user's work, such as uncommitted changes, open PRs, or code
+decisions an agent is waiting on, is not a finding. Report it only when the
+setup caused it.
+
 ## 1. Collect
 
 Find the previous `retro` threads. Read their summaries for open
