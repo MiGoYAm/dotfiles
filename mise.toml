@@ -132,17 +132,19 @@ exclude = ["/*"]
 "~/.config/opencode/AGENTS.md" = { source = "~/dotfiles/.agents/AGENTS.md" }
 "~/.claude/CLAUDE.md" = { source = "~/dotfiles/.agents/AGENTS.md" }
 "~/.codex/AGENTS.md" = { source = "~/dotfiles/.agents/AGENTS.md" }
+"~/.claude/settings.json/shared" = { source = "~/dotfiles/.claude/settings.json", merge = true }
+"~/.codex/config.toml/shared" = { source = "~/dotfiles/.codex/shared.toml", merge = true }
+"~/.t3/userdata/settings.json/shared" = { source = "~/dotfiles/.t3/settings.json", merge = true }
+# On Linux, systemd gives these variables to user services.
+"~/.config/environment.d/dotfiles.conf" = { source = "~/dotfiles/.config/environment.d/dotfiles.conf" }
 
 [dotfile_groups.desktop]
 root = "."
 exclude = ["/*"]
 
 [dotfile_groups.desktop.entries]
-"~/.claude/settings.json/shared" = { source = ".claude/settings.json", merge = true }
 "~/.claude.json/context7" = { source = ".claude/context7.json", template = "tera", merge = "missing"}
-"~/.codex/config.toml/shared" = { source = ".codex/shared.toml", merge = true }
 "~/.codex/config.toml/context7" = { source = ".codex/context7.toml", template = "tera", merge = "missing"}
-"~/.t3/userdata/settings.json/shared" = { source = ".t3/settings.json", merge = true }
 "~/.zshrc" = {}
 "~/.zprofile" = { source = "~/dotfiles/.zprofile.tmpl", mode = "template" }
 "~/.zshenv" = {}
