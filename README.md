@@ -23,3 +23,13 @@ mise bootstrap --force-dotfiles --yes
 mise bootstrap --skip repos --force-dotfiles
 mise bootstrap dotfiles apply --force --yes
 ```
+
+## Agents on other machines
+
+AV cloud (`av.sh`) and the homelab containers (`agents.yml`, hourly with `ansible-pull`) apply only the `agents` group:
+
+```bash
+mise -E agents bootstrap dotfiles apply --force --yes
+```
+
+Agent settings go in `agents`, Mac-only ones in `desktop`.
